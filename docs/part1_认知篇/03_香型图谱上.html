@@ -1,0 +1,280 @@
+<!DOCTYPE HTML>
+<html lang="zh" class="light" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>第三章：香型图谱（上）——主流香型的坐标系 - 中国白酒完整指南</title>
+
+
+        <!-- Custom HTML head -->
+        
+        <meta name="description" content="中国白酒完整指南：从认知到品鉴的完整知识体系">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="icon" href="../favicon.svg">
+        <link rel="shortcut icon" href="../favicon.png">
+        <link rel="stylesheet" href="../css/variables.css">
+        <link rel="stylesheet" href="../css/general.css">
+        <link rel="stylesheet" href="../css/chrome.css">
+        <link rel="stylesheet" href="../css/print.css" media="print">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="../FontAwesome/css/font-awesome.css">
+        <link rel="stylesheet" href="../fonts/fonts.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" href="../highlight.css">
+        <link rel="stylesheet" href="../tomorrow-night.css">
+        <link rel="stylesheet" href="../ayu-highlight.css">
+
+        <!-- Custom theme stylesheets -->
+
+    </head>
+    <body class="sidebar-visible no-js">
+    <div id="body-container">
+        <!-- Provide site root to javascript -->
+        <script>
+            var path_to_root = "../";
+            var default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "navy" : "light";
+        </script>
+
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                var theme = localStorage.getItem('mdbook-theme');
+                var sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            var theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            var html = document.querySelector('html');
+            html.classList.remove('light')
+            html.classList.add(theme);
+            var body = document.querySelector('body');
+            body.classList.remove('no-js')
+            body.classList.add('js');
+        </script>
+
+        <input type="checkbox" id="sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            var body = document.querySelector('body');
+            var sidebar = null;
+            var sidebar_toggle = document.getElementById("sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+            }
+            sidebar_toggle.checked = sidebar === 'visible';
+            body.classList.remove('sidebar-visible');
+            body.classList.add("sidebar-" + sidebar);
+        </script>
+
+        <nav id="sidebar" class="sidebar" aria-label="Table of contents">
+            <div class="sidebar-scrollbox">
+                <ol class="chapter"><li class="chapter-item expanded affix "><a href="../preface.html">前言</a></li><li class="chapter-item expanded affix "><li class="part-title">第一部分：认知篇</li><li class="chapter-item expanded "><a href="../part1_认知篇/01_酒的起源.html"><strong aria-hidden="true">1.</strong> 第一章：酒的起源——谁发明了酒</a></li><li class="chapter-item expanded "><a href="../part1_认知篇/02_什么是白酒.html"><strong aria-hidden="true">2.</strong> 第二章：什么是白酒——从发酵酒到蒸馏酒</a></li><li class="chapter-item expanded "><a href="../part1_认知篇/03_香型图谱上.html" class="active"><strong aria-hidden="true">3.</strong> 第三章：香型图谱（上）——主流香型的坐标系</a></li><li class="chapter-item expanded "><a href="../part1_认知篇/04_香型图谱下.html"><strong aria-hidden="true">4.</strong> 第四章：香型图谱（下）——边缘香型与风格迁移</a></li><li class="chapter-item expanded "><a href="../part1_认知篇/05_破除品鉴迷信.html"><strong aria-hidden="true">5.</strong> 第五章：破除品鉴迷信——挂杯、颜色、年份的真相</a></li><li class="chapter-item expanded affix "><li class="part-title">第二部分：酿造科学篇</li><li class="chapter-item expanded "><a href="../part2_酿造科学篇/06_酿造底层原理.html"><strong aria-hidden="true">6.</strong> 第六章：酿造底层原理——白酒为什么能变成白酒</a></li><li class="chapter-item expanded "><a href="../part2_酿造科学篇/07_曲为酒之骨.html"><strong aria-hidden="true">7.</strong> 第七章：曲为酒之骨——酶与微生物如何工作</a></li><li class="chapter-item expanded "><a href="../part2_酿造科学篇/08_粮食与水.html"><strong aria-hidden="true">8.</strong> 第八章：粮食与水——原料如何决定风味边界</a></li><li class="chapter-item expanded "><a href="../part2_酿造科学篇/09_窖池.html"><strong aria-hidden="true">9.</strong> 第九章：窖池——发酵容器中的微生物生态</a></li><li class="chapter-item expanded "><a href="../part2_酿造科学篇/10_蒸馏与陈化.html"><strong aria-hidden="true">10.</strong> 第十章：蒸馏与陈化——从原酒到成品的工程学</a></li><li class="chapter-item expanded "><a href="../part2_酿造科学篇/11_新工艺vs传统.html"><strong aria-hidden="true">11.</strong> 第十一章：新工艺 vs 传统工艺——现代技术与千年传承的博弈</a></li><li class="chapter-item expanded affix "><li class="part-title">第三部分：品鉴篇</li><li class="chapter-item expanded "><a href="../part3_品鉴篇/12_五味交响.html"><strong aria-hidden="true">12.</strong> 第十二章：五味交响——白酒在口腔里的结构</a></li><li class="chapter-item expanded "><a href="../part3_品鉴篇/13_用鼻子喝酒.html"><strong aria-hidden="true">13.</strong> 第十三章：用鼻子喝酒——嗅觉决定了你喝到什么</a></li><li class="chapter-item expanded "><a href="../part3_品鉴篇/14_科学品鉴指南.html"><strong aria-hidden="true">14.</strong> 第十四章：科学品鉴指南——从工具选择到系统评价</a></li><li class="chapter-item expanded affix "><li class="part-title">第四部分：健康与真相篇</li><li class="chapter-item expanded "><a href="../part4_健康与真相篇/15_酒精的旅程.html"><strong aria-hidden="true">15.</strong> 第十五章：酒精的旅程——代谢机制与健康影响</a></li><li class="chapter-item expanded "><a href="../part4_健康与真相篇/16_适量饮酒的边界.html"><strong aria-hidden="true">16.</strong> 第十六章：适量饮酒的边界——没有标准答案，只有清醒决策</a></li><li class="chapter-item expanded "><a href="../part4_健康与真相篇/17_健康宣传与解酒药真相.html"><strong aria-hidden="true">17.</strong> 第十七章：健康宣传与解酒药真相——喝酒这件事最怕自欺欺人</a></li><li class="chapter-item expanded affix "><li class="part-title">第五部分：文化传统篇</li><li class="chapter-item expanded "><a href="../part5_文化传统篇/18_酒文化不是一条直线.html"><strong aria-hidden="true">18.</strong> 第十八章：酒文化不是一条直线——从地方发酵酒到现代白酒</a></li><li class="chapter-item expanded "><a href="../part5_文化传统篇/19_中国酿造的文明底色.html"><strong aria-hidden="true">19.</strong> 第十九章：中国酿造的文明底色——微生物、时间与地域共同写作</a></li><li class="chapter-item expanded "><a href="../part5_文化传统篇/20_名酒年份与传统想象.html"><strong aria-hidden="true">20.</strong> 第二十章：名酒、年份与传统想象——文化认同如何塑造一杯酒</a></li><li class="chapter-item expanded affix "><li class="part-title">附录一：案例库</li><li class="chapter-item expanded "><a href="../appendix/案例库.html"><strong aria-hidden="true">21.</strong> 案例库——从真实问题进入白酒世界</a></li><li class="chapter-item expanded affix "><li class="part-title">附录二：系统地图</li><li class="chapter-item expanded "><a href="../appendix/系统地图.html"><strong aria-hidden="true">22.</strong> 系统地图——把白酒知识变成你的判断框架</a></li></ol>
+            </div>
+            <div id="sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <!-- Track and set sidebar scroll position -->
+        <script>
+            var sidebarScrollbox = document.querySelector('#sidebar .sidebar-scrollbox');
+            sidebarScrollbox.addEventListener('click', function(e) {
+                if (e.target.tagName === 'A') {
+                    sessionStorage.setItem('sidebar-scroll', sidebarScrollbox.scrollTop);
+                }
+            }, { passive: true });
+            var sidebarScrollTop = sessionStorage.getItem('sidebar-scroll');
+            sessionStorage.removeItem('sidebar-scroll');
+            if (sidebarScrollTop) {
+                // preserve sidebar scroll position when navigating via links within sidebar
+                sidebarScrollbox.scrollTop = sidebarScrollTop;
+            } else {
+                // scroll sidebar to current active section when navigating via "next/previous chapter" buttons
+                var activeSection = document.querySelector('#sidebar .active');
+                if (activeSection) {
+                    activeSection.scrollIntoView({ block: 'center' });
+                }
+            }
+        </script>
+
+        <div id="page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                                <div id="menu-bar-hover-placeholder"></div>
+                <div id="menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="sidebar-toggle" class="icon-button" for="sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="sidebar">
+                            <i class="fa fa-bars"></i>
+                        </label>
+                        <button id="theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="theme-list">
+                            <i class="fa fa-paint-brush"></i>
+                        </button>
+                        <ul id="theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="ayu">Ayu</button></li>
+                        </ul>
+                        <button id="search-toggle" class="icon-button" type="button" title="Search. (Shortkey: s)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="S" aria-controls="searchbar">
+                            <i class="fa fa-search"></i>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title">中国白酒完整指南</h1>
+
+                    <div class="right-buttons">
+                        <a href="../print.html" title="Print this book" aria-label="Print this book">
+                            <i id="print-button" class="fa fa-print"></i>
+                        </a>
+                        <a href="https://github.com/syrangg813s7vi-web/chinese-baijiu-complete" title="Git repository" aria-label="Git repository">
+                            <i id="git-repository-button" class="fa fa-github"></i>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="search-wrapper" class="hidden">
+                    <form id="searchbar-outer" class="searchbar-outer">
+                        <input type="search" id="searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="searchresults-outer" aria-describedby="searchresults-header">
+                    </form>
+                    <div id="searchresults-outer" class="searchresults-outer hidden">
+                        <div id="searchresults-header" class="searchresults-header"></div>
+                        <ul id="searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="content" class="content">
+                    <main>
+                        <h1 id="第三章香型图谱上清香浓香酱香三大主流"><a class="header" href="#第三章香型图谱上清香浓香酱香三大主流">第三章：香型图谱（上）——清香、浓香、酱香三大主流</a></h1>
+<blockquote>
+<p><strong>核心命题</strong>：三大香型不是口味偏好，而是三种不同的酿造哲学和地域文化的液态结晶。</p>
+</blockquote>
+<h2 id="思维框架"><a class="header" href="#思维框架">思维框架</a></h2>
+<p>很多人把香型当作喝酒时的参考：我喜欢喝哪种香型？这个问题没错，但还不够深。</p>
+<p>更有价值的问法是：每种香型背后，是什么样的酿造逻辑？是什么样的地域条件造就了它？</p>
+<p>从这个角度理解香型，你就不只是在"选口味"，而是在理解一个地方的自然环境、粮食传统和数百年积累下来的酿造智慧。</p>
+<h2 id="理论基础"><a class="header" href="#理论基础">理论基础</a></h2>
+<p>中国白酒有12种法定香型，但绝大多数消费者接触最多的是三大主流：清香型、浓香型和酱香型。这三种香型占据了中国白酒市场超过80%的份额，也代表了三种最具代表性的酿造路线。</p>
+<p><strong>清香型：纯净的北方风格</strong></p>
+<p>清香型以山西汾酒为代表，是中国白酒历史最悠久的香型之一。</p>
+<p>核心特点：<strong>清、爽、净、雅</strong>。</p>
+<p>酿造逻辑：用地缸发酵（陶缸埋在地下），酒曲以大麦和豌豆为原料，发酵温度较低。这种条件下，产生酯类物质的微生物较为单一，主要是乙酸乙酯，所以清香型白酒的香气比较"单纯"——不会让你困惑，也不会让你觉得复杂。</p>
+<p>典型风味：入口干净，有一种清新的粮食香气，余味短促。适合不习惯白酒的入门者，也适合要求口感简洁的饮者。</p>
+<p>代表品牌：汾酒（山西）、二锅头（北京）、牛栏山。</p>
+<p><strong>浓香型：南方土地的复杂馈赠</strong></p>
+<p>浓香型占中国白酒市场约60-70%的份额，是真正的"国民香型"。以四川五粮液、泸州老窖、洋河为代表。</p>
+<p>核心特点：<strong>浓、郁、甜、净</strong>。</p>
+<p>酿造逻辑：泥窖发酵，发酵期比清香型长（45-60天），酒曲多以纯小麦制作，富含多种微生物。浓香型最核心的特征来自窖泥——泥窖中长年积累的己酸菌产生己酸乙酯，这是浓香型那种甜蜜"窖香"的主要来源。</p>
+<p>关键要素：窖池的年龄。百年老窖中积累的微生物群落远比新窖复杂，这是浓香型白酒"老窖"价值的根本所在。</p>
+<p>典型风味：香气扑鼻，有明显的窖香和粮香，入口绵甜，层次比清香型丰富。</p>
+<p>代表品牌：五粮液、泸州老窖、洋河、剑南春。</p>
+<p><strong>酱香型：赤水河边的极致工艺</strong></p>
+<p>酱香型以贵州茅台为代表，在三大香型中工艺最复杂、生产成本最高。</p>
+<p>核心特点：<strong>酱香突出，幽雅细腻，空杯留香持久</strong>。</p>
+<p>酿造逻辑：每年重阳节下沙（投粮），经过9次蒸馏、8轮发酵、3年以上的陈化。整个酿造周期长达一年，而成品酒至少还需要陈放3年才装瓶。与前两种香型不同，酱香型的高温制曲（60°C以上）杀死了大多数微生物，留下的耐高温微生物赋予了独特的酱香风味。</p>
+<p>关键环境：茅台镇的赤水河谷。赤水河两岸空气中的特定微生物群落，是茅台酱香无法在异地复制的根本原因。</p>
+<p>典型风味：香气复杂而内敛，有类似酱油的发酵香气，空杯留香持久。初次喝会觉得"奇怪"，但爱上之后往往不可自拔。</p>
+<p>代表品牌：茅台、郎酒、习酒。</p>
+<h2 id="案例"><a class="header" href="#案例">案例</a></h2>
+<blockquote>
+<p><strong>茅台15年年份酒 vs 存放15年的普通茅台</strong></p>
+<p><strong>情境</strong>：市场上有两种"老酒"：一种是茅台官方出品的"15年年份酒"，另一种是消费者自己买了普通茅台存放15年后的酒。很多人会问：哪个好？</p>
+<p><strong>关键时刻</strong>：理解这个问题，需要区分"酿造时陈化"和"成品后储存"的区别。茅台年份酒的标注逻辑，是根据基酒的陈化年份调配的；而消费者自存的茅台，是成品酒在瓶中的继续变化。</p>
+<p><strong>结果</strong>：两者不可简单比较——官方年份酒有更系统的陈化管理，但成品自存的茅台也会因陈化而风味变化，各有特点。</p>
+<p><strong>启示</strong>：对于酱香型白酒，了解其陈化逻辑是判断价值的前提——不懂陈化，很容易被"年份"标签误导。</p>
+<p><strong>可迁移</strong>：任何商品中的"时间"标签，都需要弄清楚"什么时候开始计时"。</p>
+</blockquote>
+<h2 id="在你的生活中"><a class="header" href="#在你的生活中">在你的生活中</a></h2>
+<p>下次购酒，用这个简单的决策框架：</p>
+<ul>
+<li><strong>想要入门、口感简单清爽</strong>：选清香型（二锅头入门，汾酒进阶）</li>
+<li><strong>想要层次丰富、性价比高</strong>：选浓香型（洋河蓝色系、泸州老窖系列）</li>
+<li><strong>想要极致复杂体验</strong>：选酱香型（预算充裕选茅台，预算有限选习酒）</li>
+</ul>
+<h2 id="与下一章的连接"><a class="header" href="#与下一章的连接">与下一章的连接</a></h2>
+<p>三大香型确立了白酒的参照系。但中国还有另外九种香型，每一种都是某个地区数百年酿造传统的结晶。理解它们，是理解中国风味多样性的必经之路。</p>
+<hr />
+<p><strong>本章框架一句话</strong>：清香求纯净，浓香求馥郁，酱香求复杂——三种香型是三种不同的人与自然的协议。</p>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="../part1_认知篇/02_什么是白酒.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <i class="fa fa-angle-left"></i>
+                            </a>
+
+                            <a rel="next prefetch" href="../part1_认知篇/04_香型图谱下.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <i class="fa fa-angle-right"></i>
+                            </a>
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="../part1_认知篇/02_什么是白酒.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <i class="fa fa-angle-left"></i>
+                    </a>
+
+                    <a rel="next prefetch" href="../part1_认知篇/04_香型图谱下.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <i class="fa fa-angle-right"></i>
+                    </a>
+            </nav>
+
+        </div>
+
+
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="../elasticlunr.min.js"></script>
+        <script src="../mark.min.js"></script>
+        <script src="../searcher.js"></script>
+
+        <script src="../clipboard.min.js"></script>
+        <script src="../highlight.js"></script>
+        <script src="../book.js"></script>
+
+        <!-- Custom JS scripts -->
+
+
+    </div>
+    </body>
+</html>

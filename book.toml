@@ -1,0 +1,15 @@
+[book]
+title = "中国白酒完整指南"
+description = "中国白酒完整指南：从认知到品鉴的完整知识体系"
+authors = ["一波说酒", "中国酿造"]
+language = "zh"
+multilingual = false
+src = "src"
+
+[build]
+build-dir = "docs"
+
+[output.html]
+default-theme = "light"
+git-repository-url = "https://github.com/syrangg813s7vi-web/chinese-baijiu-complete"
+site-url = "/chinese-baijiu-complete/"
